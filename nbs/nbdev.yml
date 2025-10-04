@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_template"
+  site-url: "https://mtinti.github.io/nbdev_template"
+  description: "trmplete for notebook - Python & R"
+  repo-branch: main
+  repo-url: "https://github.com/mtinti/nbdev_template"
